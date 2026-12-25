@@ -1,6 +1,7 @@
 name: Sync running data by push running.csv
 
 on:
+  workflow_dispatch:
   push:
     branches:
       - master
